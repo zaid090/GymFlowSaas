@@ -1,0 +1,6 @@
+@GymFlow.API_HostAddress = http://localhost:5005
+
+GET {{GymFlow.API_HostAddress}}/api/tenants
+Accept: application/json
+
+###
